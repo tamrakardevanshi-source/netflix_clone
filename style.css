@@ -164,7 +164,7 @@ border: 1px solid rgba(246, 238, 238,0.5);
 .secimg img{
     position: relative;
     width: 100%;
-    max-width: 500px;
+    max-width: 700px;
     height: auto;
      z-index: 1;
      flex-shrink: 0; /* Prevents the image from shrinking in a flex container */
