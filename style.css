@@ -1,119 +1,83 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300&display=swap');
 
 * {
     padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-    font-family: 'poppins', sans-serif;
+    margin: 0; 
+    font-family: 'Poppins' , sans-serif;   
 }
 
 body {
     background-color: black;
-    overflow-x: hidden; 
-    width: 100%;
+    /* overflow-x: hidden;  */
+    /* width: 100%; */
 }
 
 .main {
    background-image: url("./assets/images/bg.jpg");
     background-position: center center;
     background-repeat: no-repeat;
-    background-size: cover; 
-    height: 80vh;
+    background-size: max(1200px,100vw); 
+    height: 70vh;
     width: 100%;
-    min-width: 320px; /* Prevents the container from collapsing past standard mobile width */
+    /* min-width: 320px;  */
     position: relative;
-    overflow: hidden;
+    /* overflow: hidden; */
     
 }
 
 .main .box {
     position: absolute;
     top: 0;
-    left: 0; /* Always a good practice to explicitly define the left coordinate */
-    height: 100%; /* Changed from 70vh to inherit perfectly from parent */
+    /* left: 0; Always a good practice to explicitly define the left coordinate */
+    height: 70vh; /* Changed from 70vh to inherit perfectly from parent */
     width: 100%;
     opacity: 0.69;
     background-color: black;
     /* z-index: 1; */
 }
 
-.navi {
-    height: 62px;
-    width: 100%;
-    max-width: 80vw;
+nav {
+    height: 100px;
+    /* width: 100%; */
+    max-width: 60vw;
     margin: auto;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     position: relative;
     z-index: 3;
 
 }
 
-.navi img {
-    width: 150px;
+nav img {
+    width: 130px;
+    position:relative;
+    z-index: 10;
 }
-
-
-.hero {
-    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
-    height: calc(100% - 60px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    color: white;
-    padding: 0;
+nav button{
     position: relative;
-    z-index: 1;
-    gap: 23px;
+    z-index: 10;
 }
-
-.hero> :nth-child(1) {
-    text-align: center;
-    font-size: 32px;
-    font-weight: 700;
-}
-
-.hero> :nth-child(2) {
-    font-size: 16px;
-    font-weight: 400;
-    text-align: center;
-}
-
-.hero> :nth-child(3) {
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.separation {
-    height: 7px;
-    width: 100vw;
-    background-color: rgb(39, 39, 39);
-     background-image: url("./assets/images/separation.jpg");
-    position: relative;
-    clear: both;
-    display: block;
-}
-
 .btn{
     padding: 3px 8px;
-    font-weight: bold;
-   color: white;
-    background-color:rgba(23, 23,23, 0.7);
-border: 1px solid rgba(246, 238, 238,0.5);
-border-radius: 4px;
-
+    font-weight: 400;
+    color: white;
+    background-color:rgba(248, 243, 243, 0.21);
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
 }
+
 .btn-redsm{
 padding: 3px 8px;
 background-color: red;
 color: white;
 border-radius: 4px;
-cursor: pointer;
+border: 1px solid white;
+cursor: pointer; 
 }
 .btn-redbtn{
-    white-space: nowrap;
+   
 background-color: red;
 color: white;
  padding: 3px 24px;
@@ -121,17 +85,54 @@ border-radius: 4px;
 font-size: 20px;
 font-weight: 400;
 }
+.hero {
+    font-family: 'Martel Sans',sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    /* text-align: center; */
+    padding: 0px 30px;
+    position: relative;
+    /* z-index: 1; */
+    gap: 23px;
+}
+
+.hero> :nth-child(1) {
+    font-family: 'poppins', sans-serif;
+    text-align: center;
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.hero> :nth-child(2) {
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.separation {
+    height: 5px;
+    background-color: rgb(61, 61, 61);
+}
+
+
 .main input{
-padding: 10px;
-width: 300px;
-box-sizing: border-box;
-color: white;
-font-weight: 500;
-border-radius: 4px;
+padding:7px 101px 8px 14px;
 font-size: 12px;
+border-radius: 4px;
+font-weight: 900;
 background-color:rgba(23, 23,23, 0.7);
 border: 1px solid rgba(246, 238, 238,0.5);
-
+color: white;
 }
 .hero-button{
     display: flex;
@@ -141,22 +142,18 @@ border: 1px solid rgba(246, 238, 238,0.5);
     gap: 6px;
 }
 
-.first{
+.first, .second, .third, .fourth{
     display: flex;
     align-items: center;
     justify-content: center; 
     max-width: 70vw; 
-    
+    /* flex-wrap: wrap; */
     margin: auto; 
     color: white; 
    gap: 50px;
     padding: 50px 0;
 }
-/* @media screen and (max-width: 1300px) {
-    .first, .second, .third, .fourth {
-        flex-wrap: wrap;
-    }
-} */
+
 .secimg{
     position: relative;
   
@@ -164,10 +161,10 @@ border: 1px solid rgba(246, 238, 238,0.5);
 .secimg img{
     position: relative;
     width: 100%;
-    max-width: 700px;
+    /* max-width: 700px; */
     height: auto;
      z-index: 1;
-     flex-shrink: 0; /* Prevents the image from shrinking in a flex container */
+     /* flex-shrink: 0; Prevents the image from shrinking in a flex container */
 }
 .secimg video{
     position: absolute;
@@ -176,10 +173,14 @@ border: 1px solid rgba(246, 238, 238,0.5);
     transform: translate(-50%, -50%);
     width: 65%;
     height: auto;
-  flex-shrink: 0;
+  /* flex-shrink: 0; */
 }
 
-
+section.first>div{
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
 .first>div :nth-child(1){
     font-size: 48px;
     font-weight: bolder;
@@ -189,46 +190,7 @@ border: 1px solid rgba(246, 238, 238,0.5);
     font-weight: 400;
     
 }
-@media screen and (max-width: 800px) {
-    .first>div :nth-child(1){
-    font-size: 24px;
-    font-weight: lighter;
-}
-    .first>div :nth-child(2){
-    font-size: 12px;
-    font-weight: 200;
-    
-}
-.secimg img{
-    position: relative;
-    width: 100%;
-    display: block;
-     max-width: 300px;
-    height: auto;
-     z-index: 1;
-}
-.secimg video{
-    position: absolute;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 65%;
-    height: auto;
 
-}
-
-}
-
-.second{
-    display: flex;
-    align-items: center;
-    justify-content: center; 
-    max-width: 70vw; 
-    margin: auto; 
-    color: white; 
-    gap: 50px;
-    padding: 44px 0;
-}
 .secimg2{
     position: relative;
     margin-top: 50px;
@@ -242,16 +204,6 @@ border: 1px solid rgba(246, 238, 238,0.5);
     font-size: 24px;
     font-weight: 40;
     
-}
-.fourth{
-    display: flex;
-    align-items: center;
-    justify-content: center; 
-    max-width: 70vw; 
-    margin: auto; 
-    color: white; 
-    gap: 50px;
-    padding: 40px 0;
 }
 .secimg4{
     position: relative;
@@ -267,17 +219,7 @@ border: 1px solid rgba(246, 238, 238,0.5);
     font-weight: 400;
     
 }
-.third{
-    display: flex;
-    align-items: center;
-    justify-content: center; 
-    max-width: 70vw; 
-    margin: auto; 
-    color: white;
-    gap: 50px;
-    padding: 50px 0; 
-    
-}
+
 .secimg3{
     position: relative;
   
@@ -285,7 +227,7 @@ border: 1px solid rgba(246, 238, 238,0.5);
 .secimg3 img{
     position: relative;
     width: 100%;
-    max-width: 500px;
+    max-width: 800px;
     height: auto;
      z-index: 1;
 }
@@ -313,21 +255,21 @@ border: 1px solid rgba(246, 238, 238,0.5);
     padding: 20px 10px;
     background-color: rgb(5, 5, 5);
 }
-.faq h1{
+.faq h2{
     text-align: center;
     margin-bottom: 50px;
+    font-size: 48px;
 }
 .faqbox{
     display: flex;
     justify-content: space-between;
-    margin: 10px  auto ;
+    margin: 14px  auto ;
     font-size: 20px;
-    font-weight: 400;
+    
     padding: 20px;
     cursor: pointer;
-    max-width: 80vw; 
+    max-width: 70vw; 
     background-color: rgb(36, 35, 35);
-    
     transition: background-color 0.3 ease;
 }
 .faqbox:hover{
@@ -347,19 +289,70 @@ footer{
 .questions{
     padding: 34px 0;
 }
+
 .footer a{
-    text-decoration: none;
+    font-size: 14px;
     color:white;
 }
 .footer{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     color: white;
-    margin-top: 20px;
-    margin-bottom: 20px;
+  
 }
 .footerlinks{
     display: flex;
     flex-direction: column;
+
     gap: 23px;
+}
+
+@media screen and (max-width: 1300px) {
+    nav {
+        max-width: 90vw;
+    }
+    .first, .second, .third, .fourth {
+        flex-wrap: wrap;
+    }
+    .footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  
+}
+    .hero> :nth-child(1) {
+   
+    font-size: 32px;
+   
+}
+    .hero> :nth-child(2) {
+   
+    font-size: 18px;  
+}
+    .hero> :nth-child(3) {
+   
+    font-size: 18px;
+   
+}
+.hero-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    flex-direction: column;
+    gap: 6px;
+}
+
+.faq h2{
+    text-align: center;
+   
+    font-size: 32px;
+}
+footer{
+    
+    max-width: 90vw;
+    
+}
+.footerlinks{
+    align-items: center;
+}
 }
